@@ -98,6 +98,13 @@ Windows 端的 USB 共享与挂接由 [usbipd-win](https://github.com/dorssel/us
 - `bridge.py` / `dashboard.py`：本机进程通信和 PyQt6 界面。
 - `tools/`：Linux 启动与设备权限配置；`tests/`：协议、状态切换和视频传送回归测试。
 
+## C++ 工具
+
+两个独立的 C++ 工程，只依赖 libusb（及 X11），用法见各自文档：
+
+- `cpp/`：`glxss_lcd`，引导、屏幕、动画、视频播放、扬声器、拍照。见 [`cpp/README.md`](cpp/README.md)。
+- `virtual-display/`：`glxss_mirror`，把桌面/指定窗口实时投到眼镜。见 [`virtual-display/README.md`](virtual-display/README.md)。
+
 ```sh
 .venv-linux/bin/python -m unittest discover -s tests -v
 uvx ruff check .
